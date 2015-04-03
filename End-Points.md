@@ -1,4 +1,3 @@
-# End Points
 
 ## user_table
 **GET**: GET requests will return all tables in the user schema <br>
